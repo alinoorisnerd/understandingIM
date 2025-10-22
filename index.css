@@ -1,0 +1,63 @@
+/* Cover example styles adapted from Bootstrap 5.3 cover example */
+
+:root {
+	--cover-message-width: 40rem;
+}
+
+html,
+body {
+	height: 100%;
+}
+
+body {
+	display: flex;
+	align-items: center;
+	padding-top: 40px;
+	padding-bottom: 40px;
+	background-color: #000; /* keep dark background */
+}
+
+.cover-container {
+	max-width: 42rem;
+}
+
+.nav-masthead .nav-link {
+	color: rgba(255, 255, 255, 0.55);
+	padding: 0.25rem 0.5rem;
+}
+
+.nav-masthead .nav-link:hover,
+.nav-masthead .nav-link:focus {
+	color: rgba(255, 255, 255, 0.75);
+}
+
+.nav-masthead .nav-link.active {
+	color: #fff;
+}
+
+main h1 {
+	font-size: 3.5rem;
+	font-weight: 300;
+}
+
+main p.lead {
+	font-size: 1.25rem;
+	width: var(--cover-message-width);
+	margin: 0 auto 1rem;
+}
+
+@media (min-width: 768px) {
+	.cover-container {
+		max-width: 42rem;
+	}
+}
+
+/* Small accessibility tweak for the white button on dark bg */
+.btn.btn-secondary.bg-white {
+	color: #000;
+}
+
+/* Utility: center and full height */
+.h-100 {
+	height: 100vh !important;
+}
